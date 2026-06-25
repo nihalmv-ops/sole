@@ -1,0 +1,193 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#050505;
+  font-family:sans-serif;
+}
+
+.app{
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+}
+
+.cover{
+  height:140px;
+  border-radius:20px;
+
+  background:
+  linear-gradient(
+    -45deg,
+    #9d5fff,
+    #f3f3f3,
+    #240d49
+  );
+
+  background-size:400% 400%;
+
+  animation:wave 8s ease infinite;
+}
+
+@keyframes wave{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+.card{
+  width:90%;
+  max-width:500px;
+
+  background:rgba(15,15,15,.85);
+
+  backdrop-filter:blur(20px);
+
+  border-radius:30px;
+
+  padding:20px;
+
+  z-index:10;
+}
+.profile{
+  width:120px;
+  height:120px;
+
+  border-radius:50%;
+
+  object-fit:cover;
+
+  border:4px solid #111;
+
+  margin-top:-130px;
+
+  animation:float 1s ease-in-out infinite;
+
+  box-shadow:
+    0 0 20px #4a4356,
+    0 0 40px #062b32;
+}
+
+@keyframes rotate{
+  100%{
+    filter:hue-rotate(360deg);
+  }
+}
+
+h1{
+  font-size:3rem;
+
+  background:linear-gradient(
+    90deg,
+    #7b2ff7,
+    #00d4ff
+  );
+
+  -webkit-background-clip:text;
+  color:transparent;
+
+  text-shadow:
+    0 0 20px rgba(123,47,247,.3);
+}
+
+p{
+  color:#aaa;
+  margin:15px 0 30px;
+}
+.link{
+  display:flex;
+  align-items:center;
+
+  gap:15px;
+
+  text-decoration:none;
+
+  color:white;
+
+  background:#1b1b1b;
+
+  padding:18px;
+
+  margin-top:15px;
+
+  border-radius:18px;
+
+  transition:.3s;
+}
+
+.link span{
+  flex:1;
+  text-align:left;
+}
+
+.link:hover{
+  transform:translateX(8px);
+
+  background:linear-gradient(
+    135deg,
+    #7b2ff7,
+    #00d4ff
+  );
+}
+
+.blob{
+  position:absolute;
+  width:300px;
+  height:300px;
+  border-radius:50%;
+  filter:blur(120px);
+}
+
+.blob1{
+  background:#7b2ff7;
+  top:-100px;
+  left:-100px;
+}
+
+.blob2{
+  background:#00d4ff;
+  bottom:-100px;
+  right:-100px;
+}
+
+.profile{
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+  0%{
+    transform: translateY(0);
+  }
+
+  50%{
+    transform: translateY(-12px);
+  }
+
+  100%{
+    transform: translateY(0);
+  }
+}
+
+.location{
+  color:#999;
+  margin-bottom:25px;
+}
+
+.typing{
+  margin-top:10px;
+  margin-bottom:15px;
+
+  color:#00d4ff;
+
+  font-size:1.1rem;
+
+  font-weight:600;
+
+  min-height:30px;
+}
