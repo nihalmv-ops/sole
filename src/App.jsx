@@ -76,7 +76,7 @@ sequence={[
   ➜
 </a>
 <a
-  href="https://yourportfolio"
+  href="https://premium-portfolio-blond.vercel.app/"
   className="link"
   target="_blank"
   rel="noopener noreferrer"
